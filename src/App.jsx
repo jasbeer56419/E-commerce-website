@@ -148,10 +148,10 @@ function App() {
 />
 
 
-<Route
+{/* <Route
   path="/admin/orders"
   element={<AdminOrderStatus />}
-/>
+/> */}
 
 
 
