@@ -1,0 +1,67 @@
+.floating-socials{
+  position:fixed;
+  right:20px;
+  bottom:30px;
+
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+
+  z-index:9999;
+}
+
+.social-btn{
+  width:60px;
+  height:60px;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  text-decoration:none;
+  color:#fff;
+
+  font-size:28px;
+
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+  transition:.3s ease;
+}
+
+.social-btn:hover{
+  transform:translateY(-4px);
+}
+
+.instagram{
+  background:linear-gradient(
+    45deg,
+    #f58529,
+    #dd2a7b,
+    #8134af,
+    #515bd4
+  );
+}
+
+.whatsapp{
+  background:#25D366;
+}
+
+.call{
+  background:#0a3d62;
+}
+
+@media(max-width:768px){
+
+  .floating-socials{
+    right:15px;
+    bottom:20px;
+  }
+
+  .social-btn{
+    width:52px;
+    height:52px;
+    font-size:24px;
+  }
+}

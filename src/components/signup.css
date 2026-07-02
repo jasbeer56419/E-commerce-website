@@ -1,0 +1,147 @@
+.signup-page{
+  min-height:100vh;
+  display:flex;
+  background:#f8f5ef;
+}
+
+/* LEFT SIDE */
+
+.signup-left{
+  flex:1;
+  background:linear-gradient(
+      rgba(0,0,0,.55),
+      rgba(0,0,0,.55)
+    ),
+    url("https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1200");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:60px;
+}
+
+.left-content{
+  max-width:500px;
+  color:#fff;
+}
+
+.left-content h4{
+  color:#d4af37;
+  letter-spacing:3px;
+  margin-bottom:20px;
+}
+
+.left-content h1{
+  font-size:4rem;
+  color:#d4af37;
+  margin-bottom:20px;
+}
+
+.left-content p{
+  font-size:18px;
+  line-height:1.8;
+  margin-bottom:30px;
+}
+
+.features{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  font-size:17px;
+}
+
+/* RIGHT SIDE */
+
+.signup-right{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+}
+
+.signup-card{
+  width:100%;
+  max-width:450px;
+  background:#fff;
+  padding:50px 40px;
+  border-radius:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  text-align:center;
+}
+
+.signup-card h1{
+  color:#b8860b;
+  margin-bottom:10px;
+  font-size:2.5rem;
+}
+
+.signup-subtitle{
+  color:#666;
+  margin-bottom:35px;
+}
+
+.signup-card form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.signup-card input{
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  font-size:15px;
+  outline:none;
+}
+
+.signup-card input:focus{
+  border-color:#b8860b;
+}
+
+.signup-card button{
+  background:#111;
+  color:#fff;
+  border:none;
+  padding:15px;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.login-text{
+  margin-top:25px;
+  color:#666;
+}
+
+.login-text a{
+  color:#b8860b;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px){
+
+  .signup-page{
+    flex-direction:column;
+  }
+
+  .signup-left{
+    min-height:40vh;
+    padding:40px 25px;
+  }
+
+  .left-content h1{
+    font-size:2.8rem;
+  }
+
+  .signup-right{
+    padding:25px;
+  }
+}

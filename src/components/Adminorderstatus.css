@@ -1,0 +1,294 @@
+.admin-orders {
+  padding: 25px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.admin-orders h1 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+/* Stats */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+  font-size: 30px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* Order Card */
+
+
+
+.order-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px 30px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+/* Summary Row */
+
+
+.order-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  width: 100%;
+}
+
+
+.summary-info {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+
+.customer-name {
+  min-width: 180px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.order-text {
+  min-width: 220px;
+  text-align: center;
+  font-size: 15px;
+  color: #64748b;
+}
+
+.mobile-text {
+  min-width: 140px;
+  text-align: center;
+  font-size: 15px;
+  color: #64748b;
+}
+
+.price {
+  min-width: 120px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.status-badge {
+  min-width: 110px;
+  text-align: center;
+  justify-content: center;
+}
+
+.view-btn {
+  width: 140px;
+  height: 50px;
+  flex-shrink: 0;
+}
+
+.Pending {
+  background: #f59e0b;
+}
+
+.Confirmed {
+  background: #2563eb;
+}
+
+.Packed {
+  background: #7c3aed;
+}
+
+.Shipped {
+  background: #0891b2;
+}
+
+.Delivered {
+  background: #16a34a;
+}
+
+.Cancelled {
+  background: #dc2626;
+}
+
+/* Expanded Details */
+
+.order-details {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Customer Box */
+
+.customer-box,
+.products-box {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.customer-box h3,
+.products-box h3 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.info-row strong {
+  color: #111827;
+  font-size: 14px;
+}
+
+/* Products */
+
+.product-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.product-item:last-child {
+  margin-bottom: 0;
+}
+
+.product-item img {
+  width: 75px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-details h4 {
+  margin-bottom: 6px;
+  color: #111827;
+  font-size: 15px;
+}
+
+.product-details p {
+  margin: 2px 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Footer */
+
+.order-footer {
+  grid-column: 1 / -1;
+
+  display: flex;
+  justify-content: flex-end;
+
+  padding-top: 15px;
+}
+
+.order-footer select {
+  width: 220px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+
+  .summary-info {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .admin-orders {
+    padding: 15px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .summary-info {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .order-details {
+    grid-template-columns: 1fr;
+  }
+
+  .view-btn {
+    width: 100%;
+  }
+
+  .order-footer select {
+    width: 100%;
+  }
+
+  .info-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

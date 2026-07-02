@@ -1,0 +1,114 @@
+.admin-product{
+  min-height:100vh;
+  padding:40px;
+  background:#f8f5ef;
+}
+
+.admin-product-topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.admin-product-topbar h1{
+  font-size:32px;
+  color:#222;
+}
+
+.add-product-btn{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:12px 20px;
+  border:none;
+  border-radius:10px;
+  background:#111;
+  color:#fff;
+  cursor:pointer;
+}
+
+.product-form{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  background:#fff;
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:30px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.08);
+}
+
+.product-form input{
+  width:280px;
+  height:50px;
+  padding:0 15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  outline:none;
+}
+
+.product-form textarea{
+  width:100%;
+  min-height:120px;
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  resize:none;
+  outline:none;
+}
+
+
+.checkbox-group{
+  width:100%;
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.checkbox-group label{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+/* 🔥 make checkbox smaller */
+.checkbox-group input[type="checkbox"]{
+  width:16px;
+  height:16px;
+  cursor:pointer;
+}
+.save-product-btn{
+  height:50px;
+  padding:0 25px;
+  border:none;
+  border-radius:10px;
+  background:#111;
+  color:#fff;
+  cursor:pointer;
+}
+
+.product-table{
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 8px 30px rgba(0,0,0,0.08);
+}
+
+.product-header{
+  display:grid;
+  grid-template-columns:
+  120px
+  2fr
+  1fr
+  120px
+  120px
+  150px;
+
+  padding:18px 25px;
+  background:#111;
+  color:#fff;
+  font-weight:600;
+}

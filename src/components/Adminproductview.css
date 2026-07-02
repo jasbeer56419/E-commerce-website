@@ -1,0 +1,207 @@
+.admin-view {
+  padding: 80px 40px;
+  min-height: 100vh;
+  background: #f8f5ef;
+}
+
+.admin-view h1 {
+  text-align: center;
+  font-size: 55px;
+  color: #7a4e2d;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+/* TABLE */
+
+.table-container {
+  background: #fff;
+  border-radius: 20px;
+  overflow-x: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-table thead {
+  background: #7a4e2d;
+}
+
+.product-table th {
+  color: white;
+  padding: 18px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.product-table td {
+  padding: 18px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.product-table tbody tr {
+  transition: 0.3s ease;
+}
+
+.product-table tbody tr:hover {
+  background: #faf7f2;
+}
+
+/* IMAGE */
+
+.table-image {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* QUANTITY */
+
+.qty-badge {
+  background: #f5e6c8;
+  color: #7a4e2d;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ACTION BUTTONS */
+
+
+
+
+.icon-btn{
+  width:40px;
+  height:40px;
+  border:none;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+
+.edit-btn{
+  background:#2e7d32;
+  color:#fff;
+}
+
+.delete-btn{
+  background:#e53935;
+  color:#fff;
+}
+
+.action-buttons{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+/* EDIT BOX */
+
+.edit-box {
+  background: white;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.edit-box h2 {
+  margin-bottom: 20px;
+  color: #7a4e2d;
+}
+
+.edit-box input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-actions button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-actions button:first-child {
+  background: #2e7d32;
+  color: white;
+}
+
+.edit-actions button:last-child {
+  background: #e53935;
+  color: white;
+}
+
+.qty-badge{
+  background:#f5e6c8;
+  color:#7a4e2d;
+  padding:8px 14px;
+  border-radius:30px;
+  font-weight:600;
+  display:inline-block;
+  min-width:50px;
+}
+
+.total-products {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  padding: 10px 20px;
+  background: #0f172a;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.total-products::before {
+  content: "📦";
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .admin-view {
+    padding: 40px 15px;
+  }
+
+  .admin-view h1 {
+    font-size: 35px;
+  }
+
+  .product-table th,
+  .product-table td {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .table-image {
+    width: 60px;
+    height: 80px;
+  }
+}
